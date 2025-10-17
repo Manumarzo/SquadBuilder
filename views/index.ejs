@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Squad Builder</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Link al file CSS esterno -->
+    <link href="css/styles.css" rel="stylesheet">
+     <!-- moduli JavaScript -->
+    <script defer type="module" src="js/main.js"></script>
+    <!-- Bootstrap JS and dependencies -->
+    <script defer src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script defer src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+     
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg sticky-top">
+        <div class="navbar-nav">
+            <div class="nav-item dropdown mr-3">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    Categoria
+                </a>
+                <div class="dropdown-menu" id="menuCategoria" aria-labelledby="navbarDropdown">
+                    <a class="dropdown-item" id="all">Tutti</a>
+                    <a class="dropdown-item" id="attacco">Attacco</a>
+                    <a class="dropdown-item" id="supporto">Supporto</a>
+                </div>
+            </div>
+        </div>
+        <form class="form-inline mx-auto" id="formCerca">
+            <input class="form-control mr-sm-2" id="NavBarInput" type="search" placeholder="Cerca..." aria-label="Cerca">
+            <button class="btn btn-outline-info my-2 my-sm-0" id="SearchBtn" type="submit">Cerca</button>
+        </form>
+         <div class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" id="loginDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <img src="imgs/person.svg" alt="Profilo" class="rounded-circle icon">
+            </a>
+            <div class="dropdown-menu" id="menuLogin" aria-labelledby="navbarDropdown">
+                <a class="dropdown-item" id="login-logout" href="/autenticazione">Login</a>
+                <a class="dropdown-item" id="squadra" href="/squadra">Squadra</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carosello -->
+    <div id="carosello" class="carousel slide" data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#carosello" data-slide-to="0" class="active"></li>
+            <li data-target="#carosello" data-slide-to="1"></li>
+            <li data-target="#carosello" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="imgs/Squad Builder.png" class="d-block w-100" alt="Benvenuto!">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>Benvenuto su Squad Builder</h3>
+                    <p>Dai un occhiata ai personaggi qua sotto e crea una squadra invicibile!</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="imgs/attenzione.png" class="d-block w-100" alt="Attenzione!">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>Attenzione</h3>
+                    <p>I posti nella tua squadra sono limitati, scegli solo i personaggi più affini tra loro!</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="imgs/consiglio.png" class="d-block w-100" alt="Ricorda!">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3>Ricorda</h3>
+                    <p>Puoi sempre modificare la tua squadra ogni volta che vuoi!</p>
+                </div>
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#carosello" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Precedente</span>
+        </a>
+        <a class="carousel-control-next" href="#carosello" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Successivo</span>
+        </a>
+    </div>
+    
+
+    <!-- Titolo e Griglia -->
+    <div class="container mt-5">
+        <h2 class="text-center mb-4" id="NomeLista">Album dei Personaggi</h2>
+        <!-- div cardine che conterrà tutti i personaggi a mo' di griglia -->
+        <div id="image-grid" class="row box"> 
+            <!-- Le immagini saranno inserite qui dinamicamente -->
+            
+        </div>
+    </div>
+
+    
+
+</body>
+</html>

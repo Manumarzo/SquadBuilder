@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= username ? `Squadra di ${username}` : 'La tua squadra' %></title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/styles.css" rel="stylesheet">
+
+    <script defer type="module" src="js/mainSquad.js"></script>
+
+    <script defer src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script defer src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-light bg">
+        <a class="navbar-brand" href="/">
+            <img src="/imgs/home.png" alt="Home" class="img-fluid home">
+        </a>
+
+        <div class="ml-auto">
+            <div class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" id="loginDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    <img src="/imgs/person.svg" alt="Profilo" class="rounded-circle icon">
+                </a>
+                <div class="dropdown-menu" id="menuLogin" aria-labelledby="loginDropdown">
+                    <a class="dropdown-item" id="login-logout" href="/autenticazione">Login</a>
+                    <a class="dropdown-item" id="home" href="/">Home</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 col-md-10 col-sm-12">
+                <h2 class="text-center mb-4">
+                    <%= username ? `Squadra di ${username}` : 'La tua squadra' %>
+                </h2>
+                <div id="image-grid" class="row box"> 
+                    <!-- I personaggi verranno inseriti qui dinamicamente -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+</body>
+</html>
